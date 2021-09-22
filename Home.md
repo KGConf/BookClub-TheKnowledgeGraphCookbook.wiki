@@ -1,6 +1,6 @@
-# Welcome to the KGG Book Club Wiki about "Demystifying OWL for the enterprise"!
+# Welcome to the KGG Book Club Wiki about "The Knowledge Graph Cookbook"!
 
-This club is for reading [Demystifying OWL for the Enterprise](https://www.morganclaypoolpublishers.com/catalog_Orig/product_info.php?products_id=1252).  A discount code for purchasing the book is available when you sign up for the book club. 
+This club is for reading [The Knowledge Graph Cookbook](https://www.poolparty.biz/the-knowledge-graph-cookbook).  A discount code for purchasing the book is available when you sign up for the book club. 
 
 This is a book club, not a class; the participants are expected to, well, participate.  This can mean asking questions, proposing answers, and participating in discussions.
 
@@ -10,7 +10,7 @@ This is a professional meeting, and it is expected that all attendees will compo
 
 ## The Club Wiki
 
-We will use this Wiki to manage content for the book club.  Each session has its own page, summarized in the [Schedule](https://github.com/KGConf/Bookclub-DemystifyingOWL/wiki/Book-Club-Reading-Schedule).  This is a wiki; we'd like all participants to contribute to it, including questions, answers, discussion points, etc. We want this to be a shared resource for the club. 
+We will use this Wiki to manage content for the book club.  Each session has its own page, summarized in the [Schedule](https://github.com/KGConf/BookClub-TheKnowledgeGraphCookbook/wiki/Book-Club-Reading-Schedule).  This is a wiki; we'd like all participants to contribute to it, including questions, answers, discussion points, etc. We want this to be a shared resource for the club. 
 
 ### Contributing to the Wiki
 
@@ -18,29 +18,33 @@ In order to fully contribute to the wiki, you will have to have a GitHub account
 
 ### Wiki pages
 
-Each session has its own page, with sections for Questions and Minutes.  We will gather questions up until the Tuesday before the meeting (probably cut off around noon eastern time), and put them into the wiki; these will guide the start of the discussion.  Of course, more questions can come up just before or even during the meeting; we'll do our best to chronicle these. 
+Each session has its own page, with sections for Questions and Minutes.  We will gather any notes about each session, and put them into the wiki; these will act as a collaborative note-taking space. 
 
-Answers will be minuted during the meeting, as best we can.  We may nominate a 'scribe' for each meeting to help record these. 
+Answers to the questions will be minuted during the meeting, as best we can.  We may nominate a 'scribe' for each meeting to help record these. 
 
 ## Asking questions
 
-Prepare some questions for each session in advance. Use [git issues](https://github.com/KGConf/Bookclub-DemystifyingOWL/issues) to enter them. Assign a chapter label as appropriate.  
+Prepare some questions for each session in advance. Use [git issues](https://github.com/KGConf/BookClub-TheKnowledgeGraphCookbook/issues) to enter them. Assign a session label as appropriate.  
 
-* Click [this link](https://github.com/KGConf/Bookclub-DemystifyingOWL/issues) to enter your question as a git issue.
+* Click [this link](https://github.com/KGConf/BookClub-TheKnowledgeGraphCookbook/issues) to enter your question as a git issue.
 * Click on the bright green "New Issue" button at the top right of the page.
 * Add a title and enter the content of your question using markdown syntax.
-* Add a chapter label with the appropriate number
+* Add a session label with the appropriate number
   - Click the gear icon to the right of the labels section on the far right of the page. 
-  - Click the appropriate purple/pink chapter icon; you will see a check mark.
-  - If you make a mistake, click the label again to remove the check mark.
+  - Click the appropriate purple/pink chapter icon; you will see a checkmark.
+  - If you make a mistake, click the label again to remove the checkmark.
   - There should be an OK button, but there is not. To lock in your choice, click somewhere else on the web page away from the labels area.   
 * Click on the "Submit new issue" button at the bottom right of the issue you just entered.
 * If you forgot to add a label, you can do so after submitting the issue
-* Create a separate issue for each question.  
+* Create a separate issue for each question. 
+
+We will give priority to the questions in the Git issues and then focus on the ones coming up during the session.
+
+Please feel free to launch a discussion in any issue. 
 
 ## Attending the Meetings
 
-Meetings take place every Wednesday at 11 am EST, starting January 27, 2021, going until March 17, 2021.
+Meetings take place every Monday at 11 am EST, starting November 8, 2021, going until December 13, 2021.
 
 You should have received a Zoom link by email when you registered.
 
