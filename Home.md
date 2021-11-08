@@ -1,6 +1,6 @@
 # Welcome to the KGG Book Club Wiki about "The Knowledge Graph Cookbook"!
 
-This club is for reading [The Knowledge Graph Cookbook](https://www.poolparty.biz/the-knowledge-graph-cookbook).  A discount code for purchasing the book is available when you sign up for the book club. 
+This club is for reading [The Knowledge Graph Cookbook](https://www.poolparty.biz/the-knowledge-graph-cookbook). 
 
 This is a book club, not a class; the participants are expected to, well, participate.  This can mean asking questions, proposing answers, and participating in discussions.
 
